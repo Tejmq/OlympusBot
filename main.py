@@ -2249,6 +2249,31 @@ async def handle_ratio_leaderboard(message, df, parts):
         return
 
     ranked = df.copy()
+    # Optional filter: match argument against Tank OR Name
+    filter_input = (
+        parts[2].strip().lower()
+        if len(parts) > 2 and parts[2].strip()
+        else None
+    )
+    if filter_input:
+        ranked = ranked[
+            ranked["Tank"].astype(str).str.lower().str.contains(
+                filter_input, na=False, regex=False
+            )
+            |
+            ranked["Name"].astype(str).str.lower().str.contains(
+                filter_input, na=False, regex=False
+            )
+        ].copy()
+    if ranked.empty:
+        await safe_send(
+            message.channel,
+            content=f"❌ No ratio results matching `{filter_input}`."
+        )
+        return
+
+    
+    
     ranked["Score"] = ranked["Score"].apply(parse_score)
     ranked["_PlaytimeSeconds"] = ranked["Playtime"].apply(parse_playtime)
     ranked = ranked[ranked["_PlaytimeSeconds"] > 0].copy()
