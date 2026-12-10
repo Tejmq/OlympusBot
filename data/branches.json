@@ -33,7 +33,7 @@
     "Warkwark",
     "Double Dual",
     "Double Musket",
-    "Overdoubles Twin"
+    "Overdouble Twin"
   ],
 
   "Triple Shot": [
@@ -280,7 +280,7 @@
     "Dagger",
     "Machete",
     "Hardware",
-    "Equalizer Guard",
+    "Dam",
     "Counter",
     "Equalizer-4"
   ],
@@ -311,7 +311,8 @@
     "Avian",
     "Raven",
     "Phoenix",
-    "Shoebill"
+    "Shoebill",
+    "Contestant"
   ],
 
   "Auto-3": [
@@ -322,7 +323,10 @@
     "Sniper-3",
     "Crowbar",
     "Auto-Auto-3",
-    "Combo"
+    "Combo",
+    "Quad-angle",
+    "Pinwheel",
+    "Pixie"
   ],
 
   "Trap Guard": [
@@ -407,7 +411,8 @@
     "Baltimore",
     "Mosey",
     "Corvette",
-    "Superintendent"
+    "Superintendent",
+    "Pixie"
   ],
 
   "Spawner": [
@@ -545,7 +550,8 @@
     "Heaver",
     "Auto-Launcher",
     "Hurler",
-    "Inception"
+    "Inception",
+    "Ruination"
   ],
 
   "Hewn Double": [
@@ -588,13 +594,15 @@
     "Auto-Double Gunner",
     "Bent Double Gunner",
     "Double Flank Gunner",
+    "Double Equalizer",
+    "Satelite",
     "Double Nailgun",
     "Double Machine Gunner",
     "Overdouble Gunner",
     "Double Battery",
     "Double Rimfire",
     "Double Volley",
-    "Double Equalizer"
+    "Double Corvette"
   ],
 
   "Warkwark": [
@@ -611,25 +619,27 @@
 
   "Penta Shot": [
     "Hepta Shot",
-    "Penta Double",
     "Flexed Hybrid",
+    "Penta Double",
     "Quintuplet",
     "Crackshot",
     "Auto-Penta Shot",
     "Flexed Gunner",
     "Flexed Minigun",
     "Deficiency",
-    "Waarararrk"
+    "Waarararrk",
+    "Pentuplex"
   ],
 
   "Spreadshot": [
-    "Double Spreadshot",
-    "Smearer",
-    "Auto-Spreadshot",
     "Dauber",
-    "Ballista",
+    "Smearer",
+    "Double Spreadshot",
+    "Auto-Spreadshot",
+    "Shredder",
     "Bozo",
-    "Fungus"
+    "Fungus",
+    "Ballista"
   ],
 
   "Bent Hybrid": [
@@ -663,13 +673,15 @@
 
   "Triplet": [
     "Quintuplet",
-    "Double Triplet",
     "Triprid",
+    "Double Triplet",
+    "Fissure",
     "Auto-Triplet",
-    "Lasher",
-    "Minilet",
     "Nitwit",
-    "Warklet"
+    "Minilet",
+    "Warklet",
+    "Lasher",
+    "Pentuplex"
   ],
 
   "Split Shot": [
@@ -680,7 +692,8 @@
     "Auto-Split Shot",
     "Hackshot",
     "Dork",
-    "Splinter Shot"
+    "Splinter Shot",
+    "Fissure"
   ],
 
   "Auto-Triple Shot": [
@@ -702,9 +715,12 @@
     "Spambird",
     "Bent Double Gunner",
     "Auto-Bent Gunner",
+    "Donkey",
     "Dagger",
+    "Thumbtack",
     "Bent Volley",
-    "Donkey"
+    "Bent Corvette",
+    "Bent Battery"
   ],
 
   "Bent Minigun": [
@@ -719,7 +735,8 @@
     "Besra",
     "Sizzler",
     "Auto-Bent Minigun",
-    "Bent Widget"
+    "Bent Widget",
+    "Thumbtack"
   ],
 
   "Defect": [
@@ -727,13 +744,15 @@
     "Bozo",
     "Nitwit",
     "Dork",
+    "Auto-Defect",
     "Donkey",
-    "Mangle",
-    "Loon",
-    "Klutz",
     "Besra",
     "Fault",
-    "Auto-Defect"
+    "Loon",
+    "Lapse",
+    "Klutz",
+    "kroD",
+    "Struggler"
   ],
 
   "Waarrk": [
@@ -756,12 +775,15 @@
   "Dual": [
     "Threefold",
     "Double Dual",
+    "Heat",
+    "Canvasser",
     "Ravisher",
     "Shark",
     "Nimrod",
     "Auto-Dual",
     "Bifold",
-    "Dyadic"
+    "Dyadic",
+    "Arrogater"
   ],
 
   "Bulwark": [
@@ -899,7 +921,8 @@
     "Lyncher",
     "Dyadic",
     "Mega Courser",
-    "Flicher"
+    "Flicher",
+    "Debaucher"
   ],
 
   "Predator": [
@@ -910,7 +933,8 @@
     "Auto-Predator",
     "Mega Predator",
     "Presage",
-    "Garroter"
+    "Garroter",
+    "Kaput"
   ],
 
   "Poacher": [
@@ -925,7 +949,8 @@
     "Auto-Poacher",
     "Mega Poacher",
     "Pilfer",
-    "Immolater"
+    "Immolater",
+    "Trencher"
   ],
 
   "Ordnance": [
@@ -939,7 +964,8 @@
     "Mega Ordnance",
     "Carnage",
     "Lyncher",
-    "Broadsider"
+    "Broadsider",
+    "Meddler"
   ],
 
   "Auto-Hunter": [
@@ -951,7 +977,8 @@
     "Auto-Dual",
     "Auto-Mega Hunter",
     "Auto-Prober",
-    "Auto-Courser"
+    "Auto-Courser",
+    "Auto-Scoper"
   ],
 
   "Mega Hunter": [
@@ -962,7 +989,8 @@
     "Mega Poacher",
     "Auto-Mega Hunter",
     "Mega Prober",
-    "Mega Courser"
+    "Mega Courser",
+    "Mega Scoper"
   ],
 
   "Prober": [
@@ -972,7 +1000,8 @@
     "Auto-Prober",
     "Carnage",
     "Mega Prober",
-    "Flicher"
+    "Flicher",
+    "Reacher"
   ],
 
   "Crossbow": [
@@ -1057,12 +1086,14 @@
     "Auto-Nailgun",
     "Stapler",
     "Pincer",
+    "Riveter",
     "Pinner",
     "Fang",
     "Licker",
     "Kestrel",
     "Bracer",
     "Double Nailgun",
+    "Thumbtack",
     "Binder",
     "Hammer"
   ],
@@ -1168,7 +1199,9 @@
     "Auto-Machine Gunner",
     "Salvo",
     "Double Machine Gunner",
-    "Machine Volley"
+    "Machine Volley",
+    "Stauncher",
+    "Machine Corvette"
   ],
 
   "Gunner Trapper": [
@@ -1215,7 +1248,9 @@
     "Beater",
     "Auto-Battery",
     "Double Battery",
-    "Battery Hybrid"
+    "Abuser",
+    "Deluge",
+    "Bent Battery"
   ],
 
   "Rimfire": [
@@ -1275,13 +1310,14 @@
   ],
 
   "Sprayer": [
-    "Duster",
+    "Redistributor",
+    "Focal",
+    "Atomizer",
+    "Phoenix",
     "Frother",
-    "Scatterer",
     "Foamer",
     "Shower",
-    "Auto-Sprayer",
-    "Phoenix"
+    "Auto-Sprayer"
   ],
 
   "Octo Tank": [
@@ -1301,7 +1337,8 @@
     "Tempest",
     "Gale",
     "Whirlwind",
-    "Trove"
+    "Trove",
+    "Cyclic"
   ],
 
   "Death Star": [
@@ -1309,6 +1346,7 @@
     "Designer",
     "Orbital Strike",
     "Auto-Death Star",
+    "Ruination",
     "Unity",
     "Sequence"
   ],
@@ -1336,8 +1374,9 @@
     "Sequence",
     "Trove",
     "Alloy",
+    "Spanner",
     "Auto-Combo",
-    "Band"
+    "Orchestra"
   ],
 
   "Fighter": [
@@ -1473,7 +1512,10 @@
     "Conformer",
     "Spoiler",
     "Mandible",
-    "Waster"
+    "Waster",
+    "Jimmy",
+    "Hexa-Angle",
+    "Grappler"
   ],
 
   "Auto-5": [
@@ -1483,7 +1525,10 @@
     "Spectre",
     "Sniper-5",
     "Pryer",
-    "Auto-Auto-5"
+    "Auto-Auto-5",
+    "Sawblade",
+    "Hexa-Angle",
+    "Leprechaun"
   ],
 
   "Mega-3": [
@@ -1504,8 +1549,11 @@
     "Batter-4",
     "Auto-Auto-4",
     "Wraith",
-    "Volley-4",
+    "Volley-4",    
+    "Equalizer-4",
     "Chisel",
+    "Oscillator",
+    "Mandible", 
     "Trove"
   ],
 
@@ -1530,7 +1578,11 @@
     "Auto-Crowbar",
     "Dualbar",
     "Spanner",
-    "Wrench"
+    "Wrench",
+    "Jimmy",
+    "Timmy",
+    "Gremlin",
+    "Rack"
   ],
 
   "Auto-Auto-3": [
@@ -1774,11 +1826,17 @@
     "Auto-Productionist",
     "Productiondrive",
     "Manufacture",
+    "Magnate",
     "Dirigible",
     "Palisade",
     "Gaffer",
     "Fabrication",
-    "Inducer"
+    "Inducer",
+    "Hotbed",
+    "Evoker",
+    "Roadster",
+    "Dockyard",
+    "Elf"
   ],
 
   "Cruiserdrive": [
@@ -1805,7 +1863,10 @@
     "Governer",
     "Grinder",
     "Barn",
-    "Reposit"
+    "Reposit",
+    "Garage",
+    "Dockyard",
+    "Kobold"
   ],
 
   "Baltimore": [
@@ -2670,7 +2731,8 @@
     "Draftsman",
     "Architect Guard",
     "Brainiac",
-    "Progenitor"
+    "Progenitor",
+    "Backer"
   ],
 
   "Forger": [
@@ -3269,5 +3331,154 @@
     "Owawawa",
     "Hunhere!",
     "Am Awake"
+  ],
+
+
+ "Pixie": [
+    "Leprechaun",
+    "Ghoul",
+    "Wraith",
+    "Revenant",
+    "Fairy",
+    "Gremlin",
+    "Auto-Pixie",
+    "Orchestra",
+    "Kobold",
+    "Demiurge",
+    "Fae",
+    "Nymph",
+    "Elf"
+  ],
+
+ "Scout": [
+    "Fucil",
+    "Shepherd",
+    "Picket",
+    "Shiver",
+    "Dam",
+    "Auto-Scout",
+    "Restrainer",
+    "Tri-Machine Guard",
+    "Jeremy",
+    "Radial",
+    "Tommy",
+    "Outrider",
+    "Adventurer"
+  ],
+
+ "Contestant": [
+    "Disputant",
+    "Backer",
+    "Rival",
+    "Entrant",
+    "Coper",
+    "Challanger",
+    "Amur",
+    "B-17",
+    "Auto-Contestant",
+    "Netizen",
+    "Verreaux",
+    "Shikra",
+    "Macaw",
+    "Emulator",
+    "Struggler",
+    "Mochkingjay",
+    "Grappler"
+  ],
+
+    "Redistributor": [
+    "Conduit",
+    "Refocuser",
+    "Refractor",
+    "Propagator",
+    "Flamethrower",
+    "Humidifier",
+    "Firebird",
+    "Auto-Redistributor"
+  ],
+
+    "Focal": [
+    "Central",
+    "Condencer",
+    "Catalyst",
+    "Fragmenter",
+    "Refocuser",
+    "Mizzler",
+    "Fenghuang",
+    "Auto-Focal"
+  ],
+
+    "Atomizer": [
+    "Fragmenter",
+    "Scatterer",
+    "Flamethrower",
+    "Nebulizer",
+    "Emulsifier",
+    "Saturater",
+    "Bennu",
+    "Auto-Atomizer"
+  ],
+    "Phoenix": [
+    "Firebrid",
+    "Bennu",
+    "Fenghuang",
+    "Aethon",
+    "Rarog",
+    "Vermilion",
+    "Yatagarasu",
+    "Garuda",
+    "Valravn",
+    "Auto-Phoenix",
+    "Mochkingjay"
+  ],
+    "Foamer": [
+    "Condencer",
+    "Junkyard",
+    "Refractor",
+    "Emulsifier",
+    "Afterburner",
+    "Douser",
+    "Rarog",
+    "Auto-Foamer",
+    "Stauncher"
+  ],
+    "Shower": [
+    "Mizzler",
+    "Saturater",
+    "Humidifier",
+    "Douser",
+    "Suds",
+    "Powder",
+    "Slosher",
+    "Spritz",
+    "Waterspout",
+    "Oversprayer",
+    "Auto-Shower"
+  ],
+
+    "Auto-Sprayer": [
+    "Mega Auto-Sprayer",
+    "Triple Auto-Sprayer",
+    "Auto-Frother",
+    "Auto-Redistributor",
+    "Auto-Focal",
+    "Auto-Atomizer",
+    "Auto-Foamer",
+    "Auto-Shower",
+    "Auto-Phoenix"
+  ],
+
+    "Scoper": [
+    "Kaput",
+    "Vicinity",
+    "Debaucher",
+    "Reacher",
+    "Mega Scoper",
+    "Arrogater",
+    "Meddler",
+    "Auto-Scoper",
+    "Trencher"
   ]
+  
+
 }
