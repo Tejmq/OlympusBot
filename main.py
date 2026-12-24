@@ -1471,7 +1471,7 @@ async def send_info_embed(channel, df, info_id, interaction=None):
     )
     # Image 
     # Image
-    DEFAULT_SCREENSHOT = "https://cdn.discordapp.com/attachments/1466759427955888160/1466762183378604248/id_A.jpg?ex=6a5773bb&is=6a56223b&hm=66161e5238ce024020580aa4346a10e912563c3f4f175c79a2ae2f9a1088292a"
+    DEFAULT_SCREENSHOT = "https://cdn.discordapp.com/attachments/1471844339931021342/1585754914343223478/Test_Qute.png?ex=6b2ed0d9&is=6b2d7f59&hm=9b6d2e28d85224d55f9da0c9a21982f27a18701797061ea63b32cc16520d489f"
     cdn_url = safe_val(row, "CDN", None)
     if (
         not cdn_url
